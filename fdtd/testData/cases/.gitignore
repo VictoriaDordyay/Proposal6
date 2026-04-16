@@ -1,0 +1,10 @@
+*.dat
+*.pl
+*.txt
+*.vtk
+*.bin
+*.log
+*.h5
+*.xdmf
+*.bin
+fort.17
